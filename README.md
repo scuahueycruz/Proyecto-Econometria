@@ -2,7 +2,7 @@
 
 **Econometría I, Facultad de Ciencias, UNAM · Semestre 2027-I**
 
-**Equipo:** [Cuahuey Cruz Santiago Israel], [Sandoval Galcez Evelyn Mirari]
+**Equipo:** [Cuahuey Cruz Santiago Israel], [Sandoval Galvez Evelyn Mirari]
 
 > **BORRADOR (16 dic).** Un asistente de IA redactó este primer borrador a partir de las
 > salidas del cuaderno. La guía del curso pide que el razonamiento econométrico sea del
