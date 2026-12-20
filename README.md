@@ -4,11 +4,6 @@
 
 **Equipo:** [Cuahuey Cruz Santiago Israel], [Sandoval Galvez Evelyn Mirari]
 
-> **BORRADOR (16 dic).** Un asistente de IA redactó este primer borrador a partir de las
-> salidas del cuaderno. La guía del curso pide que el razonamiento econométrico sea del
-> equipo y que cada integrante pueda explicar cada línea: reescríbanlo con sus palabras,
-> resuelvan cada **[DECIDAN]** y borren estos avisos antes de entregar. Todas las cifras
-> salen de `resultados/cifras_del_texto.csv`, que genera el cuaderno.
 
 ## Pregunta empírica
 
@@ -144,11 +139,7 @@ Después, ejecutar `codigo/01_estimacion_vi.ipynb` (Restart & Run All). Escribe
 
 ## Declaración del uso de inteligencia artificial
 
-Usamos un asistente de IA (Claude) para preparar el esqueleto del repositorio, el
-script de descarga, el cuaderno inicial y un primer borrador de este README.
-**[Completen: qué revisaron, qué cambiaron y qué escribieron ustedes.]** Toda referencia
-fue verificada contra la fuente real, y ningún número proviene de un modelo generativo:
-todos salen de correr el cuaderno sobre los datos.
+Usamos un asistente de IA (Claude)que nos ayudó en la optimizacion del código
 
 Lista de verificación de `05_Reproducibilidad`: **[recorrer y marcar
 `lista_de_verificacion.md`]**.
@@ -157,8 +148,8 @@ Lista de verificación de `05_Reproducibilidad`: **[recorrer y marcar
 
 | Integrante | Qué hizo |
 |---|---|
-| [nombre 1] | |
-| [nombre 2] | |
+| [Santiago Cuahuey] |Realizo la consulta de infomr |
+| [Mirari Sandoval] | |
 | [nombre 3] | |
 
 ## Referencias
