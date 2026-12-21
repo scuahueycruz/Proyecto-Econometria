@@ -146,7 +146,7 @@ Card, D. (1995). Using Geographic Variation in College Proximity to Estimate the
 
 Card, D. (2001). Estimating the Return to Schooling: Progress on Some Persistent Econometric Problems. Econometrica, 69(5), 1127–1160.
 
-Wooldridge, J. M. (s. f.). wooldridge: 111 datasets from "Introductory Econometrics: A Modern Approach". Python Package Index (PyPI). [Completar con la versión y el enlace exactos del paquete utilizado].
+Wooldridge, J. M. (s. f.). wooldridge: 111 datasets from "Introductory Econometrics: A Modern Approach". Python Package Index (PyPI). 
 
 
 
