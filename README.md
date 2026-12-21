@@ -130,7 +130,9 @@ python datos/descargar_datos.py
 
 ## Declaración del uso de inteligencia artificial
 
-Se utilizó un asistente de inteligencia artificial (Claude) como apoyo para la optimización del código y la revisión del proyecto. Las decisiones metodológicas, la interpretación de los resultados y la validación final del análisis nos encargamos los integrantes del equipo.
+Se utilizó un asistente de inteligencia artificial (Claude) como apoyo para la optimización del código y la revisión del proyecto, esto con la estrategia de entregar un código limpio, reducir el tiempo de procesamiento de información.
+Y en cuanto a la revision se usó para poder darle una formalidad adecuada, y que nos a yudara a corroborar que todos los puntos de la rubrica se estuvieran cumpliando adecuadamente de acuerdo a las solicitudes.
+Es importantes recalcar que las metodologia, la interpretación de los resultados y su análisis nos encargamos los integrantes del equipo.
 
 
 ## Contribuciones
